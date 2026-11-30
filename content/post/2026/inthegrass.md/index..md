@@ -2,7 +2,7 @@
 title: "in the grass [R-18]"
 date: 2026-01-03T04:08:40-06:00
 lastmod:
-type:
+type: art
 categories:
 - comics
 - working
