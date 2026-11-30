@@ -1,19 +1,16 @@
 ---
-title: 'Veil & Wound'
-date: '2026-11-30T16:42:32-06:00'
+title: "Veil & Wound"
+date: 2026-11-30T16:42:32-06:00
 lastmod:
-type: art
 categories:
 - drawings
 tags:
 - morgott
-- margit
 - mohg
 rss_ignore: false
 draft: false
-featuredImageExternal:
 ---
-I made some drawings pf Morgott and Mohg to illustrate a really moving essay by u/Saltkin7 on reddit: https://www.reddit.com/r/EldenRingLoreTalk/s/CiDTpmqPBL
+I made some drawings of Morgott and Mohg to illustrate a really moving essay by u/Saltkin7 on reddit: https://www.reddit.com/r/EldenRingLoreTalk/s/CiDTpmqPBL
 
 {{< img src="/post/2026/morgott1_tone_1000.png" alt="ink drawing of young Morgott receiving his cloak" caption="Morgott receives his cloak.">}}
 
