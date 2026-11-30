@@ -1,6 +1,6 @@
 ---
 title: "Veil & Wound"
-date: 2026-11-30T16:42:32-06:00
+date: 2026-11-30
 lastmod:
 categories:
 - drawings
