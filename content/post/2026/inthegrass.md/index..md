@@ -4,6 +4,7 @@ date: 2026-01-03T04:08:40-06:00
 lastmod:
 type:
 categories:
+- comics
 - working
 tags:
 - rogier
