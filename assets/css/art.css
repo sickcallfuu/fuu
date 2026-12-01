@@ -258,23 +258,29 @@ blockquote {
 @media screen and (width <=25rem) {
 
   body {
-    padding: 0em 0.6em;
+    font-size: 1em;
+    padding: 0;
   }
 
   header {
     font-size: large;
-    line-height: 1.8;
   }
 
   .post-list {
     font-size: 1em;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0 auto;
   }
 
   .post-list>li {
     margin-bottom: 1em;
   }
+
+  figure {
+  max-width: 100%;
+  padding: 0;
+  margin: 0.4em 0;
+}
 
   /*gallery*/
   .item {
