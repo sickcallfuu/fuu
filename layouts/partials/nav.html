@@ -2,10 +2,27 @@
     <ul class="nav">
         {{ range .Site.Sections.ByWeight}}
         {{ if not .Params.hidden }}
-        <li><time datetime="{{ .Lastmod | time.Format "2006-01-02" }}">{{ .Lastmod | time.Format "2006-01-02" }}</time> ------ <a href="{{ .Permalink }}">{{
-                .Title }}</a></li>
+
+
+        <li><time datetime="{{ .Lastmod | time.Format " 2006-01-02" }}">{{ .Lastmod | time.Format "2006-01-02" }}</time>
+            ....... {{- if .Params.tags }} <a style="font-style: italic;" href="{{ .Permalink }}">{{
+                .Title }}</a> <span
+                style="font-style:italic; font-weight: bolder; font-size:smaller; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">
+                {{ range .Params.tags }}
+                {{ . }}</span>
+            {{ end }}
+
+            {{ else }}
+            <a href="{{ .Permalink }}">{{
+                .Title }}</a>
+            {{ end }}
+        </li>
         {{ end }}
         {{ end }}
-        <li><a href="/index.xml">RSS</a></li>
+    </ul>
+    <ul class="external-links">
+        <li><a href="https://margot.maison">margot.maison</a></li>
+        <li><a href="https://www.pixiv.net/en/users/83480423">pixiv</a></li>
+        <li><a href="https://www.breakdownpress.com/store/half-gold-half-dung-by-margot-ferrick">half gold / half dung</a></li>
     </ul>
 </nav>

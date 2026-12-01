@@ -8,7 +8,7 @@
     height="{{ .Height }}" alt="fullsize screenshot"{{ end }}{{ end }}>
 </figure>
 
-{{with .NextInSection}}<p><i>previous: <a href="{{.RelPermalink}}">{{.Title}}</a></i>,</p>{{end}} 
-{{with .PrevInSection}}<p><i>next: <a href="{{.RelPermalink}}">{{.Title}}</a></i></p>{{end}}
+<p style="font-weight: bolder;"> {{with .PrevInSection}}previous: <a href="{{.RelPermalink}}">{{.Title}}</a></p>{{end}}
+<p style="font-weight: bolder;">{{with .NextInSection}}next: <a href="{{.RelPermalink}}">{{.Title}}</a>{{end}}
 
 {{ end }}

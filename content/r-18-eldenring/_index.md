@@ -1,10 +1,11 @@
 ---
-title: "Elden Ring [R-18]"
+title: "Elden Ring"
 date: 2024-01-01
 lastmod: 2025-12-07
 type: art
-layout: gallery
-categories:
+layout: list
+tags:
+- R-18
 rss_ignore: false
 draft: false
 weight: 2

@@ -3,6 +3,8 @@ title: "I am the Maggot"
 date: 2022-02-22
 lastmod:
 type: comics
+tags:
+- Solaire-of-Astora
 outputs:
 - html
 summary: 'ongoing | Dark Souls - Something I keep meaning to work on. There are 10 pages right now.'

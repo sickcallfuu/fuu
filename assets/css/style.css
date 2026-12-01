@@ -1,5 +1,6 @@
 /* Make HTML more responsive (adapted from https://github.com/mrmrs/fluidity) */
 canvas,
+img,
 iframe,
 video,
 svg,
@@ -13,21 +14,45 @@ pre {
   overflow-x: auto;
 }
 
+*,
+*:before,
+*:after {
+  box-sizing: inherit
+}
+
+html,
+body {
+  box-sizing: border-box;
+  height: 100%;
+  background-color: #f8f7fa;
+  color: #3d3c4f;
+  margin: 0;
+  max-width: 100%;
+  padding: 0.3em;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+  font-size: 1.2em;
+}
+
+.wrapper {
+  box-sizing: border-box;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 p {
-  max-width: 80em;
-  text-align: justify;
+  max-width: 50em;
+  margin: 1em auto;
   hyphens: auto;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  margin-top: 1em;
-  margin-bottom: 0.5em;
-  line-height: 1.2;
+a[href],
+a[href]:visited {
+  color: inherit
 }
 
 :not(a[href]) b,
@@ -36,9 +61,52 @@ th {
   color: inherit;
 }
 
-.nav {
-  list-style-type: none;
-  padding-bottom: 1em;
+header {
+  display: flex;
+  width: 100%;
+  height: auto;
+  padding-bottom: 0.2em;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+footer {
+  width: 100%;
+  text-align: center;
+  font-size: smaller;
+  margin-bottom: 0.2em;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+hr {
+  margin-top: 1em;
+  border: none;
+  border-top: #dfd9ec 1px solid
+}
+
+main {
+  flex-grow: 1;
+}
+
+nav {
+  margin: 0 auto;
+}
+
+nav>ul {
+  list-style: none;
+  font-size: 1.8em;
+  line-height: 1.2;
+}
+
+nav>.external-links {
+  font-size: 1.2em;
+}
+
+.post-list {
+  font-size: 1.6em;
+  line-height: 1.4;
+  margin: 0 auto;
 }
 
 hr {
@@ -76,6 +144,12 @@ figcaption {
   font: inherit;
   font-size: 75% !important;
   font-style: italic;
+}
+
+.pixel {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges
 }
 
 /* Prevent blowing up SVG images that are meant to be small */
@@ -125,7 +199,7 @@ blockquote {
   margin: auto;
 }
 
-.container > img {
+.container>img {
   max-width: 100%;
   margin-bottom: 4em;
 }
@@ -147,11 +221,6 @@ blockquote {
     padding: 0.2em;
   }
 
-  header {
-    font-size: large;
-    line-height: 1.8;
-  }
-
   /*gallery*/
   .item {
     max-width: 8em;
@@ -168,11 +237,29 @@ blockquote {
 
   body {
     padding: 0em 0.6em;
+    font-size: 1em;
   }
 
-  header {
-    font-size: large;
-    line-height: 1.8;
+  nav>ul {
+    list-style: none;
+    font-size: 1.1em;
+    line-height: 1.4;
+  }
+
+
+
+  nav>.external-links {
+    font-size: 1em;
+  }
+
+  .post-list {
+    font-size: 1em;
+    line-height: 1.4;
+    margin: 0 auto;
+  }
+
+  .post-list>li {
+    margin-bottom: 1em;
   }
 
   /*gallery*/
@@ -180,46 +267,10 @@ blockquote {
     max-width: 6.6em;
     padding: 0.1em;
   }
-  
+
   img.dithered {
     max-width: 9em;
     image-rendering: smooth;
   }
 
-}
-
-@media (prefers-color-scheme: dark) {
-  body {
-    background-color: #223;
-    color: #c9c0bb;
-  }
-
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    color: #cfcfc4;
-  }
-
-  a[href],
-  a[href]:hover,
-  a[href]:visited {
-    color: #bc8f8f;
-  }
-
-  hr {
-    border: none;
-    border-top: #645452 1px solid;
-  }
-
-  img.pixel {
-    filter: invert(1) brightness(.8);
-  }
-
-  img {
-    filter: brightness(0.95) contrast(0.9);
-  }
-  
 }

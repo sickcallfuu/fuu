@@ -1,5 +1,11 @@
 {{define "main"}}
 
+{{ range .Params.tags }}
+<p style="font-style:italic; font-weight: bolder; font-size:larger; font-weight: 700; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">{{ . }}</p>
+<p style="font-size: large; font-style: italic; font-weight: 700;">The artwork in this section is sexually explicit.</p>
+{{ end }}
+
+
 <!--$paginator-->
 {{$p := .Pages}}
 {{if .IsHome}}
@@ -9,11 +15,15 @@
 {{end}}
 {{$paginator := .Paginate $p}}
 
+
 <!--list-->
 <ul class="post-list">
     {{range $paginator.Pages}}
-    <li><time datetime="{{.Date.Format "2006-01-02"}}">{{.Date.Format "2006-01-02"}} --- </time><a href="{{.RelPermalink}}">{{.Title}}</a>
-    {{end}}</li>
+    <li><time datetime="{{.Date.Format " 2006-01-02"}}">{{.Date.Format "2006-01-02"}} ....... </time><a
+            href="{{.RelPermalink}}">{{.Title}}</a><span
+            style="font-size:small; font-family: sans-serif; font-style: italic;">{{- if .Params.tags }} {{ range
+            .Params.tags }} ({{ . }}) {{ end }}{{ end }}</span>
+        {{end}}</li>
 </ul>
 
 <!--pagination-->

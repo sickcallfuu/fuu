@@ -1,23 +1,26 @@
 <!DOCTYPE html>
 <html>
-	{{ if eq .Type "art" "comics" "teedna"}}
+	{{ if eq .Type "art" "comics" "teedna" "post" "uplog" }}
 	{{ partial "arthead.html" . }}
-	{{ else if eq .Type "post" "uplog" }}
-	{{ partial "posthead.html" . }}
 	{{ else }}
 	{{ partial "head.html" . }}
 	{{ end }}
 
 <body>
+	<div class="wrapper">
+	{{ if eq .Type "art" "comics" "teedna" }}
+	{{ partial "artheader.html" . }}
+	{{ else if eq .Type "post" "uplog" }}
+	{{ partial "postheader.html" . }}
+	{{ else }}
 	{{ partial "header.html" . }}
+	{{ end }}
 
 	<main>
 		{{- block "main" . }}{{- end }}
 	</main>
 	{{- partial "footer.html" . -}}
-
-	{{ $css := resources.Get "css/style.css" | minify }}
-    <link href="{{ $css.RelPermalink }}" rel="stylesheet">
+	</div>
 </body>
 
 </html>

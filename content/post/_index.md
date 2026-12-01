@@ -1,6 +1,6 @@
 ---
 title: blog
-type:
+layout: list
 rss_ignore: false
 draft: false
 weight: 1

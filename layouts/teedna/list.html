@@ -10,29 +10,22 @@
 {{$paginator := .Paginate $p}}
 <!--list-->
 {{ with resources.Get .Params.featuredImageExternal }}
-<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}">
+<figure><img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"></figure>
 {{ end }}
 {{ .Content }}
-<div class="flex">
+
   {{range $paginator.Pages}}
-  <div class="flex-item">
-    <a href="{{.RelPermalink}}">{{ with resources.Get .Params.featuredImageExternal }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" class="pixel2"></a>
-    {{ end }}
-    <ul>
-      <li><a href="{{.RelPermalink}}">{{.Title}}</a></li>
-      <li>{{ .Params.game }}</li>
-      <li><time datetime="{{.Date.Format " 2006-01-02"}}">{{.Date.Format "2006"}}</time></li>
-      <li>{{ .Summary }}</li>
-      <li>With:
-        <ul>
-          {{ range .Params.players }}
-          <li>{{ . }}</li>{{ end }}
-        </ul>
-      </li>
-    </ul>
-  </div>
+
+    <a href="{{.RelPermalink}}">{{ with resources.Get .Params.featuredImageExternal }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" class="pixel2"></a>{{ end }}
+    
+
+      <p><a href="{{.RelPermalink}}">{{.Title}}</a></p>
+      <p>{{ .Params.game }}, {{.Date.Format "2006"}}</p>
+      <p>{{ .Summary }}</p>
+      <p>With: {{ range .Params.players }}{{ . }}, {{ end }}</p>
+      <p>.</p>
   {{end}}
-</div>
+
 
 <!--pagination-->
 {{template "_internal/pagination.html" .}}

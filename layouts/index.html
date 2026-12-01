@@ -1,17 +1,27 @@
 <!DOCTYPE html>
 <html>
 {{- partial "head.html" . -}}
-<body>
-    {{- partial "header.html" . -}}
-    <p>{{ .Site.Params.subtitle }}</p>
-    <p>updated <time datetime="{{.Date.Format "2006-01-02"}}">{{ range (where .Site.Pages "Section" "uplog") }} {{ range first 1 .Data.Pages }} <a
-            href="{{.RelPermalink}}">{{.Date.Format "2006-01-02"}}</a>.</time>{{ end }}{{ end }}</p>
-    {{- partial "nav.html" . -}}
-    
-    <img src="https://cdn.margot.maison/fuu/images/rog_open_crop.jpg" width="1032" height="729"
-        alt="cropped image of a rogier and d drawing.">
 
-    {{- partial "footer.html" . -}}
+<body>
+    <div class="wrapper">
+        {{- partial "header.html" . -}}
+        <main>
+        <p>{{ site.Title }} <sup>...here is my fromsoft fanart</sup></p>
+        
+        
+            <p>site updated <time datetime="{{.Date.Format " 2006-01-02"}}">{{ range (where .Site.Pages "Section" "uplog") }}
+                    {{
+                    range first 1 .Data.Pages }} <a href="{{.RelPermalink}}">{{.Date.Format "2006-01-02"}}</a>.</time>{{
+                end
+                }}{{ end }}</p>
+            <p style="font-weight: 700; font-style: italic;">* some content is explicit and is marked as <span style="font-size: smaller; font-weight: bold; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">R-18</span><p>
+                
+            {{- partial "nav.html" . -}}
+            
+        </main>
+
+        {{- partial "footer.html" . -}}
+    </div>
 </body>
 
 </html>

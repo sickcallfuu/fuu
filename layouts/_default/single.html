@@ -1,19 +1,20 @@
 {{define "main"}}
 
 <h1>{{.Title}}</h1>
-<time datetime="{{.Date.Format " 2006-01-02"}}">{{.Date.Format "2006-01-02"}}</time>
-<div class="postmeta">
-    <p>category: {{range (.GetTerms "categories")}}<a href="{{.RelPermalink}}">{{.LinkTitle}}</a>, {{end}} </p>
-    <p>tags: {{range (.GetTerms "tags")}}<a href="{{.RelPermalink}}">{{.LinkTitle}}</a>, {{end}} </p>
-</div>
 
+<ul>
+    <li>{{.Date.Format "2006-01-02"}}</li>
+    <li>category: {{range (.GetTerms "categories")}}<a href="{{.RelPermalink}}">{{.LinkTitle}}</a>, {{end}} </li>
+    <li>tags: {{range (.GetTerms "tags")}}<a href="{{.RelPermalink}}">{{.LinkTitle}}</a>, {{end}} </li>
+</ul>
 
 <!--TOC-->
 {{.TableOfContents}}
 
 <!--Content-->
 {{.Content}}
-{{with .PrevInSection}}<p>previous: <i><a href="{{.RelPermalink}}">{{.Title}}</a></i>{{end}} / 
-{{with .NextInSection}}next: <i><a href="{{.RelPermalink}}">{{.Title}}</a></i></p>{{end}}
+<p>.</p>
+<p style="font-weight: bolder;"> {{with .PrevInSection}}previous: <a href="{{.RelPermalink}}">{{.Title}}</a></p>{{end}}
+<p style="font-weight: bolder;">{{with .NextInSection}}next: <a href="{{.RelPermalink}}">{{.Title}}</a>{{end}}
 
 {{end}}

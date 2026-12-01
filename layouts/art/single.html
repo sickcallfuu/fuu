@@ -1,11 +1,17 @@
 {{define "main"}}
 
-<ul class="postmeta">
-    <li>{{ .Date.Format "2006-01-02" }}</li>
-    <li>{{ .Description }}</li>
-    <li>{{- if .Params.tags }} {{ range .Params.tags }} [{{ . }}]{{ end }}{{ end }}</li>
-</ul>
+<dl>
+<dt style="visibility: hidden;">info:</dt>
+<dd>{{ .Date.Format "2006-01-02" }}</dd>
+{{ if .Description }}
+<dd>{{ .Description }}</dd>
+{{ end }}
+{{- if .Params.tags }} 
+<dd>{{ range .Params.tags }} 
+({{ . }}){{ end }}</dd>
+{{ end }}
+</dl>
 
-{{.Content}}
+{{ .Content }}
 
 {{end}}

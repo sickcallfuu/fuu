@@ -2,7 +2,6 @@
 title: "last coil of longing"
 date: 2025-07-17
 lastmod:
-type:
 categories:
 - reading
 tags:

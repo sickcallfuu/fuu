@@ -3,6 +3,9 @@ title: "A God for Every Metal"
 date: 2023-12-20
 lastmod:
 type: comics
+tags: 
+- Sorcerer-Rogier
+- D-Hunter-of-the-Dead
 outputs:
 - html
 summary: '12 pages | Elden Ring - Drawn in December 2023 for PLUIE, issue 7 of Lagon Revue (published summer 2024.)'
