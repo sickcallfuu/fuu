@@ -146,17 +146,16 @@ tfoot {
   font-weight: bold;
 }
 
-figure {
+figure >img {
+  display: block;
   max-width: 100%;
-  padding: 1em;
   margin: 0 auto;
-  text-align: center;
 }
 
 figcaption {
   font: inherit;
   font-size: 75% !important;
-  max-width: 350px;
+  font-style: italic;
 }
 
 /* Prevent blowing up SVG images that are meant to be small */
