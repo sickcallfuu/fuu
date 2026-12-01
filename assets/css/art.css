@@ -146,10 +146,14 @@ tfoot {
   font-weight: bold;
 }
 
+figure {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
 figure >img {
   display: block;
   max-width: 100%;
-  margin: 0 auto;
 }
 
 figcaption {
@@ -259,7 +263,7 @@ blockquote {
 
   body {
     font-size: 1em;
-    padding: 0;
+    padding: 0.2em;
   }
 
   header {
@@ -279,8 +283,12 @@ blockquote {
   figure {
   max-width: 100%;
   padding: 0;
-  margin: 0.4em 0;
+  margin: 0 auto;
 }
+
+  figure>img {
+    padding: 0;
+  }
 
   /*gallery*/
   .item {
