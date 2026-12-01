@@ -6,8 +6,10 @@ categories:
 tags: 
 - spider
 - cocoon
+toc: false
 ---
-# From J. H. Fabre's Life of the Spider
+
+## excerpt from J. H. Fabre's Life of the Spider
 
 
 {{< img src="/images/haligtreecocoons2.png" alt="Cocoons hanging from the Brace of Elphael" caption="Cocoons hanging from the Brace of Elphael">}}

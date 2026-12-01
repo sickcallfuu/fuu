@@ -4,14 +4,14 @@ date: 2022-09-16T03:01:14-05:00
 categories:
 - reading
 tags:
-- lioneljohnson
+- Lionel-Johnson
 ---
 
 Lionel Johnson, July 1883  
 I copied the arrangement of this (with a excerpt from Lionel Johnson&#39;s letters) from Nina Antonia&#39;s Incurable, The Haunted Writings of Lionel Johnson, the Decadent Era&#39;s Dark Angel
 # A DREAM  
 &#128865;
->Did I ever tell you
+> Did I ever tell you
 a strange kind of dream I had a few months
 ago? I was sleeping quietly when I felt a
 shock go right through me, and I seemed to
@@ -27,7 +27,8 @@ poem: it is now somewhat unintelligible, but
 absolutely accurate as a faithful record of im-
 mense sensations and influences. I have never
 experienced anything like it before or since.  
->>One night far up amongst the white stars dreaming  
+
+>> One night far up amongst the white stars dreaming  
 I knew my soul wafted away from me,    
 To where a clear coruscant light was gleaming  
 And shot forth rays across a stilly sea.    

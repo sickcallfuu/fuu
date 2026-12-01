@@ -5,19 +5,19 @@ lastmod:
 categories:
 - reading
 tags:
-- john_berger
-- michelangelo
+- John_Berger
+- Michelangelo
 rss_ignore: false
 draft: false
 toc: false
 
 ---
 
-From Portraits: John Berger on Artists:
+## excerpt from Portraits: John Berger on Artists
 
->The four kinds of space Michelangelo played with on the ceiling - the space of bas-relief, the space of high-relief, the corporeal space of the twenty nudes whom he dreamt as a beatitude as he lay painting on his back, and the infinite space of the heavens - these distinct spaces are now clearer and more astonishingly articulated than they were before. Articulated, Marisa, with the aplomb of a master snooker player! And if the ceiling had been badly cleaned, this would have been the first thing lost.
+> The four kinds of space Michelangelo played with on the ceiling - the space of bas-relief, the space of high-relief, the corporeal space of the twenty nudes whom he dreamt as a beatitude as he lay painting on his back, and the infinite space of the heavens - these distinct spaces are now clearer and more astonishingly articulated than they were before. Articulated, Marisa, with the aplomb of a master snooker player! And if the ceiling had been badly cleaned, this would have been the first thing lost.
 
->I've discovered something else too: it leaps to the eye but no one quite faces up to it. Perhaps because the Vatican is so formally imposing. Between its worldly wealth on one hand, and its list of eternal punishments on the other, the visitor is made to feel exceedingly small. The excessive riches of the Church and the excessive punishments the Church prescribed were really complementary.
+> I've discovered something else too: it leaps to the eye but no one quite faces up to it. Perhaps because the Vatican is so formally imposing. Between its worldly wealth on one hand, and its list of eternal punishments on the other, the visitor is made to feel exceedingly small. The excessive riches of the Church and the excessive punishments the Church prescribed were really complementary.
 
 >Without hell, the wealth would have appeared as theft! Anyway, visitors today from all over the world are so awed they forget about their little things.
 

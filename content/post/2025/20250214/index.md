@@ -6,7 +6,7 @@ type: post
 categories:
 - reading
 tags:
-- sade
+- Sade
 rss_ignore: false
 draft: false
 ---
@@ -15,7 +15,7 @@ The rss feed was using the wrong link so it was all messed up... should be fixed
 
 Anyway...
 
-From **The 120 Days of Sodom**:
+## excerpt from The 120 Days of Sodom
 
 >As soon as all these matters had been decided and the summer having already begun, they turned their thoughts to the transporting of the various objects which were, during the four months sojourn on Durce's estate, to render its inhabitation comfortable and agreeable. A vast store of furniture and mirrors, of viands and wines and liqueurs of all kinds were ordered borne thither, workmen were sent there, and little by little the numerous subjects were conducted to the château where Durcet, who had gone ahead, received, lodged, and established them as they arrived.
 

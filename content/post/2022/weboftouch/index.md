@@ -1,13 +1,14 @@
 ---
-title: "Weboftouch"
+title: "Web of touch"
 date: 2022-09-17T02:50:13-05:00
 categories: 
 - reading
 tags: 
-- hanshennyjahnn
+- Hans-Henny-Jahnn
+toc: false
 ---
 
-# Kebad Kenya, by Hans Henny Jahnn. 
+## excerpt from Kebad Kenya, by Hans Henny Jahnn. 
 *Translated by Malcolm R. Green.*
 
 *Taken from Hans Henny Jahnn, The Living Are Few, The Dead Many, Atlas Press, 2012.*
