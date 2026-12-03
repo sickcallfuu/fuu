@@ -1,5 +1,5 @@
 ---
-title: "Dark Souls"
+title: "Dark Souls*"
 date: 2024-01-01
 lastmod: 2025-10-07
 type: art

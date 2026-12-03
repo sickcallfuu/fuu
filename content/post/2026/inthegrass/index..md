@@ -6,9 +6,9 @@ categories:
 - comics
 - working
 tags:
+- '*R-18*'
 - rogier
 - comics
-- R18
 rss_ignore: false
 draft: false
 ---
